@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{
+        width: 300px;
+        margin: 100px auto;
+    }
+    img{
+        width: 300px;
+        transition: all 2s;
+    }
+    .box{
+        perspective: 1000px;
+    }
+    .box img:hover{
+        /* 旋转取值正负，左手法则：左手握住旋转轴，拇指指向正向，四指弯曲的方向为正值方向 */
+        transform: rotateX(360deg);
+    }
+</style>
+<body>
+    <div class="box">
+        <img src="../HTML+CSS/学成在线/images/bottom01.jpg" alt="">
+    </div>
+    
+</body>
+</html>

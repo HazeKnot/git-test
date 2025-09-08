@@ -1,0 +1,14 @@
+.father{
+    color: red;
+    .son{
+        width: 200px;
+        a{
+            color: orange;
+            // &配合伪类或者nth-child结构伪类使用
+            &:hover{
+                color: blue;
+            }
+        }
+
+    }
+}

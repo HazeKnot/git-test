@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    /* 相对定位：1、改变位置的参照物是自己原来的位置 */
+    /* 2、不脱标，占位 */
+    /* 相对定位 */
+    .div1{
+        position: relative;
+        top: 100px;
+        left: 200px;
+    }
+    /* 绝对定位 */
+    /* 绝对定位特点：1、脱标不占位 
+                    2、先找最近已经定位的祖先元素，所有祖先元素都没有定位，参照浏览器可视区改位置
+                    3、显示模式特点改变，宽高生效（具备了行内块特点）*/
+    .img1{
+        width: 400px;
+    }
+    .news{
+        position: relative;
+        margin: 100px auto;
+        width: 400px;
+        height: 350px;
+        background-color: #f8f8f8;
+    }
+    .news span{
+        position: absolute;
+        top:50%;
+        right: 50%;
+        display: block;
+        width: 92px;
+        height: 32px;
+        background-color: rgb(0,0,0,0.6);
+        text-align: center;
+        line-height: 32px;
+        color: #fff;
+    }
+</style>
+<body>
+    <!-- 相对定位 -->
+     <!--子级设置绝对位置，父级设置相对位置 -->
+    <P>cbghkasbfjkzsbgk;jbSJKvbsBgkhVRHKGVVG JkesVGJKASBJKGBeGBKJsebGKHekHGVvGKHAEWVGV</P>
+    <div class="div1"><img src="../学成在线/images/bottom03.jpg" alt=""></div>
+    <p>dvniasbvasdbvgvhiSDBDfhbsDhlvghjsgvlAEVEgSHJgvhlashigvsvghjavhgvawvgjavgvajvghjavgjvaerjlhvgjalsvghjsVGasvgjhjgvvdgawvgjjdv </p>
+    <br>
+    <!-- 绝对定位 -->
+     <div class="news">
+        <img src="../学成在线/images/bottom01.jpg" alt="" class="img1">
+        <span>展会活动</span>
+        <h4>2222世界移动大会</h4>
+     </div>
+     <br><br>
+     <br><br><br><br><br><br><br><br>
+    
+</body>
+</html>

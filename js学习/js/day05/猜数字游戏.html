@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    function getRandomNum(N, M) {
+      return Math.floor(Math.random() * (M - N + 1)) + N;
+    }
+    let random = getRandomNum(1, 10)
+    console.log(random)
+    let flag = true
+    for (let i = 0; i < 3; i++) {
+      let num = prompt('请输入一个1-10之间的数字')
+      if (num === random) {
+        alert('恭喜你，猜对了！')
+        flag = false
+        break
+      } else if (num > random) {
+        alert('猜大了')
+      } else {
+        alert('猜小了')
+      }
+      
+    }
+    if(flag){
+        alert('次数已用完')
+      }
+    alert('游戏结束，正确答案是：' + random)
+      
+      
+  </script>
+</body>
+</html>
